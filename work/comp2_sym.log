@@ -1,0 +1,6 @@
+modules 4
+c sym candidate 113 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/2'} 521
+c sym unsolved 112 None 1037
+c sym unsolved 124 None 1179
+/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-lm6m95pq', '/mp-mqszwv5f', '/mp-i27qjazl', '/mp-x7uwmsln', '/mp-23ma04mr', '/mp-9rp38t6u'}
+  warnings.warn(

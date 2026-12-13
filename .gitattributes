@@ -1,0 +1,2 @@
+# The final TSV field is empty for motifs without a design.
+work/certificates/*/motifs.tsv whitespace=-blank-at-eol

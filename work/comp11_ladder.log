@@ -1,0 +1,7 @@
+modules 22
+c ladder candidate 118 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/4'} 1111
+c ladder candidate 120 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/4'} 1327
+c ladder candidate 115 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/4'} 2388
+c ladder candidate 119 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/4'} 3730
+/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-jfdnugdl', '/mp-cfzegctc', '/mp-tellamjo', '/mp-0da8wrxu', '/mp-esthcdqd', '/mp-qy6ju7a_'}
+  warnings.warn(

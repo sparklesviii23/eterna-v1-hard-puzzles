@@ -1,0 +1,21 @@
+b easy 38 {'sa': '2/2'} 0
+d easy 57 {'sa': '2/2'} 0
+c easy 82 {'sa': '2/2'} 0
+d easy 67 {'sa': '2/2'} 1
+c easy 61 {'sa': '2/2'} 0
+c easy 64 {'sa': '2/2'} 0
+d easy 63 {'sa': '2/2'} 0
+d easy 81 {'sa': '2/2'} 2
+a easy 55 {'sa': '1/2'} 4
+b easy 61 {'sa': '1/2'} 6
+a easy 82 {'sa': '2/2'} 5
+b easy 34 {'sa': '1/2'} 0
+b easy 90 {'sa': '1/2'} 16
+c easy 65 {'sa': '2/2'} 1
+d easy 56 {'sa': '2/2'} 1
+a hard_unsolved 46 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/2'} 224
+a easy 85 {'sa': '1/2'} 13
+b hard_unsolved 44 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/2'} 244
+b easy 54 {'sa': '1/2'} 2
+/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-ap9u_0gf', '/mp-psp0o6q3', '/mp-0itn7ttc', '/mp-i2251rmn', '/mp-5x2jrci8', '/mp-dlql_gvm'}
+  warnings.warn(

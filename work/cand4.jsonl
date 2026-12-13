@@ -1,0 +1,19 @@
+{"cat": "b", "family": "v2refuted2", "target": "....(((((((.((((.....)).)))).)))))....", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "d", "family": "junction2", "target": "..(((...((....))..((....)).((....)).....)))..............", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "c", "family": "symmetry2", "target": "..(((..((((((((.(((((....))).)))).))))))..((((((((.(((((....))).)))).))))))..)))..", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "d", "family": "junction2", "target": "..((..((....)).......((....)).((....))((....)).......))............", "status": "easy", "screen": {"sa": "2/2"}, "secs": 1}
+{"cat": "c", "family": "symmetry2", "target": "...((((((.((((....)).)))).)))).((((((.((((....)).)))).))))...", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "c", "family": "symmetry2", "target": "..(((..((.....(((....))).....))..((.....(((....))).....))..)))..", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "d", "family": "junction2", "target": "..((.....((....)).......((....)).....((....))..(((....))).))...", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "d", "family": "junction2", "target": "..(((.((....))..((....)).(((....)))..(((..((....)).....(((....)))...))).....)))..", "status": "easy", "screen": {"sa": "2/2"}, "secs": 2}
+{"cat": "a", "family": "lp_tail", "target": ".......(.........(((((.....))))).........).............", "status": "easy", "screen": {"sa": "1/2"}, "secs": 4}
+{"cat": "b", "family": "v2refuted2", "target": "..(((.((.((...)).((...))...)).((.((...)).((...))...))...)))..", "status": "easy", "screen": {"sa": "1/2"}, "secs": 6}
+{"cat": "a", "family": "razor2", "target": "......((((...((......(..........(((.....)))..........).........))...))))..........", "status": "easy", "screen": {"sa": "2/2"}, "secs": 5}
+{"cat": "b", "family": "v2refuted2", "target": "....(((((.((((.....))).)).))))....", "status": "easy", "screen": {"sa": "1/2"}, "secs": 0}
+{"cat": "b", "family": "v2refuted2", "target": "...((((.((.((....))).)))))..(((((.((....)).(((....))).)))))..(((((((....)))(....)..))))...", "status": "easy", "screen": {"sa": "1/2"}, "secs": 16}
+{"cat": "c", "family": "symmetry2", "target": "...((........(((....)))......))...((........(((....)))......))...", "status": "easy", "screen": {"sa": "2/2"}, "secs": 1}
+{"cat": "d", "family": "junction2", "target": "..((((....))..((....)).(((....))).((....)).))...........", "status": "easy", "screen": {"sa": "2/2"}, "secs": 1}
+{"cat": "a", "family": "lp_tail", "target": ".......(..........(((......)))......).........", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 224}
+{"cat": "a", "family": "razor2", "target": "......((((.....(........(..........(((((......)))))..........).......)..)))).........", "status": "easy", "screen": {"sa": "1/2"}, "secs": 13}
+{"cat": "b", "family": "v2refuted2", "target": "....(((((((.(((.(((.....)).))).)).))))))....", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 244}
+{"cat": "b", "family": "v2refuted2", "target": "...((.((...)).((...))...))..((.((...)).((...))...))...", "status": "easy", "screen": {"sa": "1/2"}, "secs": 2}

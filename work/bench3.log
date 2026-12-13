@@ -1,0 +1,112 @@
+m 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+m 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+m 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+m 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+m 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 0 {'n': 10, 'mfe': 2, 'uniq': 2, 'uniq_both': 2, 'requested': 10}
+p 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+sa 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'iters': 20000}
+sa 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'iters': 20000}
+sa 0 {'n': 10, 'mfe': 1, 'uniq': 0, 'iters': 20000}
+ref 0 refuted
+m 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+m 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+m 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+m 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+m 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+sa 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'iters': 20000}
+sa 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'iters': 20000}
+Process SpawnPoolWorker-5:
+Process SpawnPoolWorker-4:
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/connection.py", line 449, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/connection.py", line 449, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/connection.py", line 449, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/connection.py", line 449, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-saq_l1t3', '/mp-q_02yv9d', '/mp-0p72sz6a', '/mp-cvdoxw3b', '/mp-3trbxyom', '/mp-ji58r0q4'}
+  warnings.warn(

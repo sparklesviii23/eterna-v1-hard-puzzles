@@ -1,0 +1,24 @@
+id	loops	junction	sites	status	leaves	rivals	seconds	margin	motif	design
+1	1	0	38	designable	0	0	0.000521917	10	R...[].......[]........[].......[].....	GAGGCAUAAAAACGAGUAAAAAGCAAAAAGAAUCAGAA
+2	1	0	24	designable	0	0	7.3209e-05	50	(..........[]..........)	CAUUAAUAGAAUGGCCAGAAGUAG
+3	1	0	4	designable	0	0	3.1917e-05	9999	([])	GUGU
+4	1	0	6	designable	0	0	6.375e-06	9999	(....)	CAAUAG
+5	1	0	18	designable	0	0	2.5875e-05	40	(.......[].......)	CAAGUAGACGACAAAGCG
+6	1	0	8	designable	0	0	1.4833e-05	9999	(......)	GGAUAAAC
+7	1	0	22	designable	0	0	2.7291e-05	180	(.........[].........)	GAAAUGACAAUGCCAAAGAGAC
+8	2	0	60	refuted	1	1	0.222951	0	R...(..........[]..........).......[]........[].......[].....	
+9	2	0	54	refuted	1	1	0.173282	0	R...[].......(.......[].......)........[].......[].....	
+10	2	0	54	refuted	1	1	0.170924	0	R...[].......[]........(.......[].......).......[].....	
+11	2	0	58	refuted	1	1	0.192897	0	R...[].......[]........[].......(.........[].........).....	
+12	2	0	26	designable	0	0	1.5667e-05	430	(..........([])..........)	GAAAAAAAAAGGCGCAAAACAAGACC
+13	2	0	6	designable	0	0	2.542e-06	670	(([]))	GCUGGC
+14	2	0	8	designable	0	0	2.916e-06	270	((....))	GGAAAACC
+15	2	0	20	designable	0	0	0.000209541	20	(.......([]).......)	CAGUACUGGCGCGCGCAAAG
+16	2	0	10	designable	0	0	7.167e-06	40	((......))	GGGACAAUCC
+17	2	0	24	designable	0	0	9.4042e-05	50	(.........([]).........)	GAGUCAAGAGAGCUGAAUAAAUAC
+18	3	0	28	designable	0	0	0.000250084	160	(..........(([]))..........)	CAAUAACAAAUACCGGUCAAAAAACAAG
+19	3	0	8	designable	0	0	5.709e-06	470	((([])))	UACUAGUA
+20	3	0	10	designable	0	0	7.125e-06	180	(((....)))	ACGUAAACGU
+21	3	0	22	designable	0	0	0.000112792	150	(.......(([])).......)	CAAAAAUCCCGCGGCAAAAUAG
+22	3	0	12	designable	0	0	1.075e-05	390	(((......)))	CCCACUAAAGGG
+23	3	0	26	designable	0	0	1.7834e-05	280	(.........(([])).........)	CAAGAAUAAAGCUAGCAAAACAAAAG

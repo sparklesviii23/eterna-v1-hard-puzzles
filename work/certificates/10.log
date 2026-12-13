@@ -1,0 +1,8 @@
+loops 1: 8 new motifs: 0 refuted, 8 designable, 0 undecided; 0 s
+loops 2: 14 new motifs: 4 refuted, 10 designable, 0 undecided; 0 s
+loops 3: 12 new motifs: 0 refuted, 12 designable, 0 undecided; 0 s
+stage 1: 1 of 1 targets refuted
+loops 4: 0 new motifs: 0 refuted, 0 designable, 0 undecided; 0 s
+loops 5: 0 new motifs: 0 refuted, 0 designable, 0 undecided; 0 s
+junction motifs: 0 new motifs: 0 refuted, 0 designable, 0 undecided; 0 s
+targets 1: refuted with at most 3 loops 1, with 4 to 5 loops 0, with junction motifs 0; not refuted 0; stage 1 0 s, total 0 s

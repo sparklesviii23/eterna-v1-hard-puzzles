@@ -1,0 +1,24 @@
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{lmodern,amsmath,tikz,booktabs,capt-of}
+\usepackage[hidelinks]{hyperref}
+\setlength\emergencystretch{1em}
+\definecolor{sea}{gray}{0.05}
+\definecolor{rust}{gray}{0.62}
+\newcommand{\arcplot}[2]{%
+\begin{tikzpicture}[x=0.094cm,y=0.094cm]
+\node[anchor=west,font=\small] at (0,20) {#1};
+\draw[gray] (0,0)--(\last,0);
+\foreach \a/\b in {#2} {\pgfmathsetmacro{\radius}{(\b-\a)/2}
+\draw[sea,thick] (\a,0) arc(180:0:\radius);}
+\end{tikzpicture}\par}
+\newcommand{\gapplot}[1]{\begin{tikzpicture}[x=1.46cm,y=125mm]
+\foreach \i/\a/\b in {#1} {
+\fill[sea] (\i-.22,0) rectangle (\i-.02,\a);
+\fill[rust] (\i+.02,0) rectangle (\i+.22,\b);
+\node[below,font=\small] at (\i,0) {\i};
+\node[above,font=\scriptsize] at (\i,\a) {\a};}
+\draw (0.5,0)--(10.5,0);
+\end{tikzpicture}}
+\newcommand{\target}[3]{\par\vspace{4pt}{\bfseries#1\quad #2}\hfill{\small #3 nt}\par\nopagebreak}
+\newcommand{\plotKnife}{\def\last{157}\arcplot{Knife Edge I}{17/23,16/24,15/25,14/26,13/27,3/37,55/61,54/62,53/63,52/64,43/73,92/97,91/98,90/99,89/100,88/101,79/110,130/137,129/138,128/139,127/140,126/141,116/151}}
+\newcommand{\plotShift}{\def\last{118}\arcplot{Register Shift I}{17/22,16/23,15/24,14/25,3/36,56/61,55/62,54/63,53/64,43/74,91/96,90/97,89/98,88/99,80/107}}

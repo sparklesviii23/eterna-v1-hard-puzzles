@@ -1,0 +1,95 @@
+easy (6, 7, 4, 4, 7, 22) 56 {'sa': '1/2'} 49
+unsolved (6, 7, 4, 4, 8, 22) 57 None 178
+unsolved (6, 7, 4, 4, 9, 22) 58 None 180
+unsolved (6, 7, 4, 4, 10, 22) 59 None 188
+unsolved (6, 8, 4, 4, 7, 22) 57 None 171
+candidate (6, 8, 4, 4, 8, 22) 58 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/2'} 197
+unsolved (6, 8, 4, 4, 9, 22) 59 None 194
+unsolved (6, 8, 4, 4, 10, 22) 60 None 210
+unsolved (6, 9, 4, 4, 7, 22) 58 None 191
+unsolved (6, 9, 4, 4, 8, 22) 59 None 201
+candidate (6, 9, 4, 4, 9, 22) 60 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/2'} 214
+unsolved (6, 9, 4, 4, 10, 22) 61 None 217
+unsolved (6, 10, 4, 4, 7, 22) 59 None 197
+unsolved (6, 10, 4, 4, 8, 22) 60 None 185
+unsolved (6, 10, 4, 4, 9, 22) 61 None 186
+candidate (6, 10, 4, 4, 10, 22) 62 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/2'} 207
+easy (6, 7, 4, 5, 7, 22) 57 {'sa': '2/2'} 106
+unsolved (6, 7, 4, 5, 8, 22) 58 None 152
+unsolved (6, 7, 4, 5, 9, 22) 59 None 159
+unsolved (6, 7, 4, 5, 10, 22) 60 None 166
+unsolved (6, 8, 4, 5, 7, 22) 58 None 157
+candidate (6, 8, 4, 5, 8, 22) 59 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/2'} 175
+unsolved (6, 8, 4, 5, 9, 22) 60 None 169
+unsolved (6, 8, 4, 5, 10, 22) 61 None 197
+unsolved (6, 9, 4, 5, 7, 22) 59 None 218
+unsolved (6, 9, 4, 5, 8, 22) 60 None 238
+unsolved (6, 9, 4, 5, 10, 22) 62 None 257
+unsolved (6, 10, 4, 5, 7, 22) 60 None 225
+unsolved (6, 10, 4, 5, 8, 22) 61 None 232
+easy (6, 7, 4, 6, 7, 22) 58 {'sa': '2/2'} 14
+unsolved (6, 10, 4, 5, 9, 22) 62 None 231
+unsolved (6, 10, 4, 5, 10, 22) 63 None 248
+unsolved (6, 7, 4, 6, 8, 22) 59 None 206
+unsolved (6, 7, 4, 6, 9, 22) 60 None 211
+unsolved (6, 7, 4, 6, 10, 22) 61 None 224
+unsolved (6, 8, 4, 6, 7, 22) 59 None 204
+easy (6, 8, 4, 6, 8, 22) 60 {'sa': '1/2'} 228
+unsolved (6, 8, 4, 6, 9, 22) 61 None 205
+unsolved (6, 8, 4, 6, 10, 22) 62 None 213
+unsolved (6, 9, 4, 6, 7, 22) 60 None 190
+unsolved (6, 9, 4, 6, 8, 22) 61 None 207
+easy (6, 9, 4, 6, 9, 22) 62 {'sa': '1/2'} 233
+unsolved (6, 9, 4, 6, 10, 22) 63 None 222
+unsolved (6, 10, 4, 6, 7, 22) 61 None 272
+unsolved (6, 10, 4, 6, 8, 22) 62 None 275
+easy (6, 7, 5, 4, 7, 22) 58 {'sa': '2/2'} 65
+unsolved (6, 10, 4, 6, 9, 22) 63 None 281
+easy (6, 10, 4, 6, 10, 22) 64 {'sa': '1/2'} 244
+unsolved (6, 7, 5, 4, 8, 22) 59 None 204
+unsolved (6, 7, 5, 4, 9, 22) 60 None 207
+unsolved (6, 7, 5, 4, 10, 22) 61 None 211
+unsolved (6, 8, 5, 4, 7, 22) 59 None 196
+candidate (6, 8, 5, 4, 8, 22) 60 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/2'} 221
+unsolved (6, 8, 5, 4, 9, 22) 61 None 210
+unsolved (6, 8, 5, 4, 10, 22) 62 None 220
+unsolved (6, 9, 5, 4, 7, 22) 60 None 199
+unsolved (6, 9, 5, 4, 8, 22) 61 None 204
+easy (6, 9, 5, 4, 9, 22) 62 {'sa': '1/2'} 236
+unsolved (6, 9, 5, 4, 10, 22) 63 None 232
+unsolved (6, 10, 5, 4, 7, 22) 61 None 213
+unsolved (6, 10, 5, 4, 8, 22) 62 None 215
+unsolved (6, 10, 5, 4, 9, 22) 63 None 225
+easy (6, 7, 5, 5, 7, 22) 59 {'sa': '1/2'} 62
+easy (6, 10, 5, 4, 10, 22) 64 {'sa': '1/2'} 265
+unsolved (6, 7, 5, 5, 8, 22) 60 None 209
+unsolved (6, 7, 5, 5, 9, 22) 61 None 225
+unsolved (6, 7, 5, 5, 10, 22) 62 None 243
+unsolved (6, 8, 5, 5, 7, 22) 60 None 220
+easy (6, 8, 5, 5, 8, 22) 61 {'sa': '1/2'} 251
+unsolved (6, 8, 5, 5, 9, 22) 62 None 241
+unsolved (6, 8, 5, 5, 10, 22) 63 None 250
+unsolved (6, 9, 5, 5, 7, 22) 61 None 229
+unsolved (6, 9, 5, 5, 8, 22) 62 None 246
+candidate (6, 9, 5, 5, 9, 22) 63 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/2'} 278
+unsolved (6, 9, 5, 5, 10, 22) 64 None 264
+unsolved (6, 10, 5, 5, 7, 22) 62 None 242
+unsolved (6, 10, 5, 5, 8, 22) 63 None 259
+unsolved (6, 10, 5, 5, 9, 22) 64 None 262
+easy (6, 7, 5, 6, 7, 22) 60 {'sa': '2/2'} 62
+candidate (6, 10, 5, 5, 10, 22) 65 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/2'} 299
+unsolved (6, 7, 5, 6, 8, 22) 61 None 227
+unsolved (6, 7, 5, 6, 9, 22) 62 None 240
+unsolved (6, 7, 5, 6, 10, 22) 63 None 243
+unsolved (6, 8, 5, 6, 7, 22) 61 None 217
+easy (6, 8, 5, 6, 8, 22) 62 {'sa': '1/2'} 233
+unsolved (6, 8, 5, 6, 9, 22) 63 None 226
+unsolved (6, 8, 5, 6, 10, 22) 64 None 236
+unsolved (6, 9, 5, 6, 7, 22) 62 None 230
+unsolved (6, 9, 5, 6, 8, 22) 63 None 260
+candidate (6, 9, 5, 6, 9, 22) 64 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/2'} 296
+unsolved (6, 9, 5, 6, 10, 22) 65 None 285
+unsolved (6, 10, 5, 6, 7, 22) 63 None 264
+unsolved (6, 10, 5, 6, 8, 22) 64 None 274
+unsolved (6, 10, 5, 6, 9, 22) 65 None 271
+candidate (6, 10, 5, 6, 10, 22) 66 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/2'} 277

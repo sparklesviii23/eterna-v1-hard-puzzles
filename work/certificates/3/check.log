@@ -1,0 +1,4 @@
+certificates: 3 checked, 3 valid, 2 of them strict (never an MFE structure, not even tied)
+refuted targets: 1 checked, 1 valid; 3 energy differences of full-length structures equal the local terms
+negative controls: 21 of 21 forged certificates for designable motifs rejected ({'leaf not closed': 21}); 0 of 0 truncated certificates rejected
+ALL VALID

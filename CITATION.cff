@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this benchmark collection when using the targets or results."
+type: dataset
+title: "Ten Hard Vienna 1 RNA Inverse-Folding Benchmarks: Unique-MFE Witnesses Under Turner 1999 With Certified Turner 2004 Impossibility"
+authors:
+  - family-names: Pomirleanu
+    given-names: Vlad-Andrei
+repository-code: "https://github.com/sparklesviii23/eterna-v1-hard-puzzles"
+url: "https://github.com/sparklesviii23/eterna-v1-hard-puzzles"
+version: "1.0.0"
+date-released: 2026-12-13
+license: CC-BY-4.0
+license-url: "https://github.com/sparklesviii23/eterna-v1-hard-puzzles/blob/main/LICENSE"

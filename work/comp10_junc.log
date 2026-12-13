@@ -1,0 +1,7 @@
+modules 59
+d junc candidate 178 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/4'} 9123
+d junc unsolved 172 None 9908
+d junc candidate 173 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/4'} 6041
+d junc candidate 170 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/4'} 6834
+/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-mh2q3s67', '/mp-uc3j74gm', '/mp-edhdqw_i', '/mp-wx5depmj', '/mp-wzmtz705', '/mp-g64342tz'}
+  warnings.warn(

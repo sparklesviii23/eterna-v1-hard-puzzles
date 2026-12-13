@@ -1,0 +1,30 @@
+{"cat": "b", "family": "Z", "target": "...((((.((((((....)))).))))))....", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "b", "family": "Z", "target": "....(((((.((((((....)))).)))))))........", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "a", "family": "L", "target": "...(.........(((((....))))).......)...........", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 363}
+{"cat": "a", "family": "L", "target": "...(......((((((......))))))........).............", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 442}
+{"cat": "a", "family": "D", "target": "....(.....(....((((.....)))).....).......)......", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 292}
+{"cat": "a", "family": "D", "target": "....(.....(.....((((((....))))))....)....)................", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 663}
+{"cat": "b", "family": "Z", "target": "..((((((.((((((.....)))).))))))))..", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "a", "family": "D", "target": ".....(.....(.....(((((......))))).....)......)................", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 769}
+{"cat": "d", "family": "M", "target": "..((...((....))..(......((((....)))).....).....((....)).)).....", "origin": "direct", "status": "candidate", "witness": "CAGGACCCCGCAAGGACGAUUCAUACCAGCAAUGGUUACAGCAGCACGCGUAAGCCCCAAACG", "ev": {"seq": "CAGGACCCCGCAAGGACGAUUCAUACCAGCAAUGGUUACAGCAGCACGCGUAAGCCCCAAACG", "target": "..((...((....))..(......((((....)))).....).....((....)).)).....", "len": 63.0, "mfe_d2": -13.6, "E_target_d2": -13.6, "match_d2": 1.0, "mult_d2": 1.0, "gap_d2": 0.2, "P_target": 0.1358, "ens_defect": 0.113, "uniq_d1": 1.0, "E_target_d1": -13.3, "gap_d1_capped": 0.2, "nsub_d2win3": 5.0, "nsub_d1win": 2.0}, "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 845}
+{"cat": "a", "family": "L", "target": "......(...........((((....))))..........)........................", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 893}
+{"cat": "a", "family": "L", "target": ".......(........((((....))))...........)...............", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 448}
+{"cat": "b", "family": "Z", "target": "....((((((.((((((.(((((.....))).))))).)))))))))..", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "a", "family": "L", "target": "...(........(((((......)))))........)................", "status": "easy", "screen": {"sa": "1/2"}, "secs": 3}
+{"cat": "d", "family": "M", "target": "..(((.(((....)))(...((((....)))).....).....(((....)))..((....)))))......", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 1325}
+{"cat": "c", "family": "T", "target": "....(......((((.....))))........)....(......((((.....))))........).............", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 1459}
+{"cat": "d", "family": "M", "target": "..(((...((....))...((....))..(((....))).)))..", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "b", "family": "Z", "target": "..((((.(((((.....))).))))))......", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "a", "family": "D", "target": "......(.....(........((((((......)))))).......)........).........", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 700}
+{"cat": "a", "family": "D", "target": "...(.......(.......((((.....))))......).......).................", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 565}
+{"cat": "a", "family": "L", "target": "......(........(((((.....))))).......)...................", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 467}
+{"cat": "d", "family": "M", "target": "..((...(......((((......))))....)..(((....))).(...((((.....)))).....)))........", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 1535}
+{"cat": "b", "family": "Z", "target": ".....((((.((((((.....))).)))))))..", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "a", "family": "D", "target": "....(........(.......((((......)))).....)......)...................", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 724}
+{"cat": "c", "family": "T", "target": "....(.......((((....))))........)....(.......((((....))))........).....", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 945}
+{"cat": "d", "family": "M", "target": "..(((...(((....))).(.....((((......))))......).(...((((......))))...).)))......", "status": "hard_unsolved", "screen": {"inv": {"n": 3, "mfe": 0, "uniq": 0, "uniq_both": 0}, "sa": "0/2"}, "secs": 1392}
+{"cat": "d", "family": "M", "target": "..((.....(((....)))...((....)).(((....)))...))..", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "b", "family": "Z", "target": "....(((((.((((.((((((....)))).)))).))))))).....", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "b", "family": "Z", "target": ".....(((((.(((((.(((((....))).)))).))))))))....", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}
+{"cat": "d", "family": "M", "target": "..(((.((....))((....))((....))..((....))..)))........", "status": "easy", "screen": {"sa": "2/2"}, "secs": 1}
+{"cat": "b", "family": "Z", "target": "...((((((((.(((((.....))).)))).)))))).......", "status": "easy", "screen": {"sa": "2/2"}, "secs": 0}

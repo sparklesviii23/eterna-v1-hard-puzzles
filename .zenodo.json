@@ -1,0 +1,25 @@
+{
+  "title": "Ten Hard Vienna 1 RNA Inverse-Folding Benchmarks: Unique-MFE Witnesses Under Turner 1999 With Certified Turner 2004 Impossibility",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Pomirleanu, Vlad-Andrei"
+    }
+  ],
+  "description": "Ten inverse-folding targets with unique minimum free energy witnesses in ViennaRNA 1.8.5 and independently checked exclusion certificates for ViennaRNA 2.6.4. Includes trial counts, a manuscript and reproduction scripts. The manuscript and original data use CC BY 4.0. Original code uses MIT. The bundled ViennaRNA source and its derivative retain their original terms.",
+  "version": "1.0.0",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "RNA inverse folding",
+    "ViennaRNA",
+    "Eterna",
+    "minimum free energy"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24992959",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

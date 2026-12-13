@@ -1,0 +1,4 @@
+modules 8
+e crowd candidate 134 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/2'} 836
+/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-6hdvow3s', '/mp-hl55w24q', '/mp-wlzve2lf', '/mp-u3gx_5nf', '/mp-tnfe5mzh', '/mp-wn1ax44b'}
+  warnings.warn(

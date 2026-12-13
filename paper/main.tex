@@ -1,0 +1,177 @@
+\documentclass[11pt]{article}
+\usepackage{figures}
+\title{Ten Hard Vienna 1 RNA Inverse-Folding Benchmarks: Unique-MFE Witnesses Under Turner 1999 With Certified Turner 2004 Impossibility}
+\author{Pomirleanu Vlad-Andrei\thanks{Repository: \url{https://github.com/sparklesviii23/eterna-v1-hard-puzzles}. The public target sheet contains no witness sequences.}}
+\date{13 December 2026}
+\hypersetup{pdfauthor={Pomirleanu Vlad-Andrei},pdftitle={Ten Hard Vienna 1 RNA Inverse-Folding Benchmarks: Unique-MFE Witnesses Under Turner 1999 With Certified Turner 2004 Impossibility}}
+\begin{document}
+\maketitle
+\begin{abstract}
+An inverse-folding benchmark must distinguish a failed search from a target that the energy model excludes. Ten RNA targets of length 115 to 180 nucleotides provide paired tests of this distinction. Each target has a witness sequence for which the target is the unique minimum free energy (MFE) structure in ViennaRNA 1.8.5 at 37~$^\circ$C. The same witness passes both dangling-end settings. Under ViennaRNA 2.6.4 with Turner 2004 parameters and double dangles, a local motif certificate excludes every sequence for each target under the unique-MFE criterion. Automated searches in the older model rarely returned the target even when ties were accepted. Trial counts vary by target and method. The results describe the recorded searches and support separate tests of feasibility and search performance.
+\end{abstract}
+\tableofcontents
+\newpage
+\section{Introduction}
+\subsection{The design problem}
+Given a sequence, a folding algorithm selects a structure of minimum free energy. Inverse folding fixes the structure and asks for a sequence. If several structures share the minimum, the output can depend on how the algorithm resolves a tie. A unique minimum removes that ambiguity. A sequence that meets this stricter condition is called a witness.
+
+The Eterna100 benchmark exposed difficulties that persist across design methods, including repeated elements and weakly supported pairs~\cite{eterna}. Its \href{https://github.com/eternagame/eterna100-benchmarking}{V1 and V2 conventions} also illustrate a problem in comparing solvers. A change of folding engine can alter the answer to the design question itself. The Turner 1999 and Turner 2004 parameter sets assign different costs to local structural features~\cite{turnerold,turnernew}. A small change in the balance between loop cost and stacking energy can reverse the order of competing folds.
+
+\subsection{Scope of the benchmark}
+The present collection keeps the target fixed across models. Razor's Edge probes isolated closing pairs. Vienna 1 Only highlights the model change. Symmetry Trap repeats related modules, Junction Trap places short stems at branch points, and Crowded Landscape combines several sources of competition. These categories describe construction choices. All ten targets share the model dependence.
+
+The public targets appear in the appendix. The witness files are separate so that a solver can be tested without exposing its input to a known solution.
+\section{Thermodynamic models and exact verification protocol}
+\subsection{Reference build}
+The reference executables come from the unmodified ViennaRNA 1.8.5 archive, built with the configuration in \texttt{README.md}. The source file is
+\texttt{third\_party/dl/ViennaRNA-1.8.5.tar.gz}. Its SHA-256 digest is
+\par{\small\ttfamily f4e2d94beaf77165e8321758e4ab0ad1c5d49879cefa12e48b07d09ed2d0ecf9}\par
+The checks use Turner 1999 parameters at 37~$^\circ$C. For a fixed sequence let $T$ denote the target and $S$ any admissible secondary structure. The subscripts on $E$ specify the dangle option. Energies are in kcal/mol.
+
+\subsection{Double dangles}
+With \texttt{-d2}, \texttt{RNAfold} must return $T$. A second call to \texttt{RNAsubopt -d2 -e 0} enumerates all structures at the minimum. The list must contain exactly one entry and that entry must equal $T$. Equality of energies alone would admit a tie.
+
+\subsection{Single dangles}
+The default \texttt{-d1} setting restricts the use of an unpaired base next to competing helix ends. Double dangles allow both end contributions. All relevant Turner 1999 dangle terms are nonpositive. Including the extra terms can therefore only lower the energy or leave it unchanged. For each fixed structure,
+\[
+ E_{d1}(S) \ge E_{d2}(S).
+\]
+First, the default fold must equal $T$. Let $m_{d2}$ be the double-dangle minimum. Any competitor that defeats or ties $T$ must satisfy
+\[
+ E_{d2}(S) \le E_{d1}(S) \le E_{d1}(T).
+\]
+Thus a complete candidate list follows from \texttt{RNAsubopt -d2} with a window of $E_{d1}(T)-m_{d2}+0.01$ above $m_{d2}$. The small allowance protects the enumeration boundary. The verifier applies \texttt{RNAeval -d1} to the list and rejects any distinct structure at or below the target energy. The search code's enumeration cap does not apply to this check.
+
+\subsection{Exclusion under Turner 2004}
+ViennaRNA 2.6.4 uses a different parameter set~\cite{vienna}. Failure of a particular witness under \texttt{-d2} leaves other sequences possible. The \emph{eterna-open} project (\href{https://doi.org/10.5281/zenodo.24992959}{doi:10.5281/zenodo.24992959}) supplies the tool \texttt{joint\_motif\_refuter}. It identifies a motif for which each admissible assignment has a rival of equal or lower energy. A decision tree partitions the assignments and names a rival at each leaf. Replacing the motif preserves its external context. A single such motif excludes a unique global minimum. The independent checker verifies assignment coverage, rival legality and the maximum energy difference at each leaf.
+
+For example, motif 8 of Knife Edge I has a single leaf. Its rival removes the isolated closing pair and retains the enclosed helix. The largest certified rival-minus-target difference is $-20$ in the checker's integer units. Even the least favorable assignment therefore gives a strictly better rival.
+\section{Modular construction methodology}
+\subsection{Mapping an isolated pair}
+An isolated pair closes an internal loop around a short inner helix. Removing the pair leaves the helix intact and exposes both flanks to the exterior. This gives a simple rival fold. The closing pair lacks the adjacent stack that would support it in a longer stem. Its local sequence must compensate for the cost of the loop.
+
+The script \texttt{grid.py} varies the lengths of the flanks, the inner helix, the hairpin and the exterior tails. A search for a witness precedes a screen for easy cases. The map records the outcome of a finite search. In particular, an unsolved grid point supplies no proof of impossibility. The script \texttt{harvest.py} collects solved examples from related families for reuse as modules.
+
+\subsection{Assembly and refinement}
+The input to \texttt{compose2.py} consists of a local target and its witness for each module. After trimming exterior runs, the procedure joins modules with unpaired spacers or places them on branches of a junction. The corresponding sequence fragments supply an initial assignment. This assignment still requires a full fold because bases in separate modules can pair across a spacer.
+
+\begin{center}
+\plotKnife
+\plotShift
+\captionof{figure}{Base pairs in the public targets. Each arc connects paired positions on a common nucleotide scale. The broad outer arcs mark isolated pairs. The inner arcs form stacked stems. Uncovered line segments separate modules.}
+\end{center}
+The extended search uses the energy gap and the ensemble free-energy difference between the target and the full ensemble. A mutation can improve the gap to the nearest rival while leaving many other folds accessible. The ensemble term measures their collective effect. The final witness test uses the complete target under each dangle rule.
+
+\subsection{Expected search difficulties}
+In Register Shift, a change that strengthens a local helix may also stabilize pairing with a similar segment elsewhere. At a junction, a change to a closing pair can alter the contributions of several adjacent ends. In a crowded landscape, removal of the current best rival may reveal another at nearly the same energy. These mechanisms motivate the designs. The benchmark does not isolate their individual effects.
+\section{The ten puzzles and automated-solver benchmark}
+Stock \texttt{RNAinverse} used a random start per run in MFE mode (\texttt{-Fm}) or partition-function mode (\texttt{-Fp}). Simulated annealing (SA) started with GC pairs and unpaired A bases. It used defect-directed mutations and an MFE objective for 20,000 steps. A hit required the target to be an MFE fold under \texttt{-d2}. Ties counted.
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rlrrrrl@{}}
+\toprule ID & Target & nt & \texttt{-Fm} & \texttt{-Fp} & SA & Vienna 2\\\midrule
+1 & Knife Edge I & 157 & 0/53 & 0/60 & 0/14 & Excluded\\
+2 & Knife Edge II & 162 & 0/3 & 0/10 & 0/14 & Excluded\\
+3 & Vienna 1 Only: Zigzag & 161 & 0/53 & 1/60 & 0/14 & Excluded\\
+4 & Vienna 1 Only: Four Rings & 160 & 0/53 & 0/60 & 0/54 & Excluded\\
+5 & Register Shift I & 118 & 0/53 & 0/60 & 0/44 & Excluded\\
+6 & Register Shift II & 115 & 0/23 & 0/10 & 0/14 & Excluded\\
+7 & Short-Stem Junctions I & 180 & 0/53 & 1/60 & 0/44 & Excluded\\
+8 & Short-Stem Junctions II & 178 & 0/3 & 0/10 & 0/14 & Excluded\\
+9 & Crowded House I & 134 & 0/53 & 1/60 & 1/70 & Excluded\\
+10 & Crowded House II & 170 & 0/53 & 0/60 & 0/70 & Excluded\\
+\bottomrule\end{tabular*}\par
+\captionof{table}{Hits per recorded trial in Vienna 1. The last column gives the independent Vienna 2 unique-MFE verdict. Each exclusion has a motif certificate.}\end{center}
+The largest observed fraction was 1/60. Zigzag, Short-Stem Junctions I and Crowded House I each had a partition-function hit. Only Crowded House I also had an SA hit. No MFE-mode run succeeded.
+\newpage
+\noindent\textbf{Witness properties.} The gap compares the target with the best distinct structure for the same sequence. It measures the separation at the minimum. The ensemble statistics account for all structures at the specified temperature.
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrr@{}}
+\toprule ID & $E_{d2}$ & $E_{d1}$ & $\Delta_{d2}$ & $\Delta_{d1}$ & $P(T)$ & $D$\\\midrule
+$1$ & $-29.12$ & $-29.12$ & $0.07$ & $0.07$ & \texttt{7.69e-05} & $0.157$\\
+$2$ & $-22.70$ & $-22.70$ & $0.07$ & $0.07$ & \texttt{3.98e-05} & $0.167$\\
+$3$ & $-32.58$ & $-32.58$ & $0.07$ & $0.07$ & $0.000201$ & $0.153$\\
+$4$ & $-32.90$ & $-32.90$ & $0.05$ & $0.05$ & $0.000169$ & $0.104$\\
+$5$ & $-20.76$ & $-20.76$ & $0.05$ & $0.05$ & $0.000381$ & $0.135$\\
+$6$ & $-32.06$ & $-32.06$ & $0.05$ & $0.05$ & $0.00369$ & $0.136$\\
+$7$ & $-45.36$ & $-43.36$ & $0.17$ & $0.10$ & $0.000744$ & $0.142$\\
+$8$ & $-38.06$ & $-34.46$ & $0.17$ & $0.17$ & $0.00106$ & $0.154$\\
+$9$ & $-32.83$ & $-32.33$ & $0.14$ & $0.14$ & $0.000809$ & $0.140$\\
+$10$ & $-35.32$ & $-35.12$ & $0.04$ & $0.04$ & $0.0027$ & $0.103$\\
+\bottomrule\end{tabular*}\par
+\captionof{table}{Witness properties. $E$ is the minimum and $\Delta$ the gap to the nearest distinct fold in kcal/mol. $P(T)$ and normalized ensemble defect $D$ use double dangles. All minima are unique under each option.}\end{center}
+$P(T)$ is the equilibrium probability of the entire target. The defect $D$ is the expected fraction of positions with the wrong partner or pairing state. Crowded House II has the smallest double-dangle gap and the smallest defect. A competitor close in energy can preserve much of the target. Neither measure alone predicts the other.
+
+\paragraph{Certificate evidence.}
+For each target, the following table selects a checked motif with the smallest upper bound on the rival energy difference. Motif identifiers are local to the target. For a selected motif $M$, let $B$ be the maximum of $E(\text{rival})-E(M)$ over compatible assignments in the leaf. The values use the integer scale of the checker. A zero bound would suffice to exclude a unique optimum.
+
+\begin{center}\small
+\begin{tabular}{rrrrr}
+\toprule Target ID & Motif ID & Leaves & Rivals & $B$\\\midrule
+1 & 8 & 1 & 1 & $-20$\\
+2 & 8 & 1 & 1 & $-20$\\
+3 & 9 & 1 & 1 & $-20$\\
+4 & 8 & 1 & 1 & $-40$\\
+5 & 7 & 1 & 1 & $-40$\\
+6 & 7 & 1 & 1 & $-40$\\
+7 & 10 & 1 & 1 & $-20$\\
+8 & 12 & 1 & 1 & $-20$\\
+9 & 16 & 1 & 1 & $-30$\\
+10 & 19 & 1 & 1 & $-30$\\
+\bottomrule\end{tabular}\par
+\captionof{table}{One strict exclusion per target, taken from the independent verification reports. Each selected tree has a single leaf, so the same rival applies to all assignments of that motif.}
+\end{center}
+Every selected bound is negative. In this collection, the stronger conclusion follows that the target cannot even tie for the minimum under the specified Vienna 2 model. This claim depends on the strict certificates. A failed fold of the Vienna 1 witness alone would leave the design question open.
+\newpage
+\section{Discussion and scope limits}
+\subsection{What changes with the energy model?}
+In Knife Edge, the loss of an isolated pair opens a large loop. In Zigzag and Four Rings, the same local vulnerability survives changes in the surrounding structure. The Vienna 2 certificates exploit local alternatives. A different sequence elsewhere in the molecule cannot resolve a certified obstruction. This comparison changes the parameter set and software version together. It cannot attribute the result to a single parameter.
+\begin{center}
+\gapplot{1/0.07/0.07,2/0.07/0.07,3/0.07/0.07,4/0.05/0.05,5/0.05/0.05,6/0.05/0.05,7/0.17/0.10,8/0.17/0.17,9/0.14/0.14,10/0.04/0.04}
+\captionof{figure}{Witness gaps in kcal/mol by puzzle ID. Left bars (black) show \texttt{-d2}, with values above each pair. Right bars (gray) show \texttt{-d1}. Only Short-Stem Junctions I changes gap, from 0.17 to 0.10.}
+\end{center}
+\subsection{Puzzlemaker compatibility}
+For the Eterna100 Vienna 1 sample solutions, the recorded target matches were 99/100 under \texttt{-d1} and 82/100 under \texttt{-d2}. This favors the former as a proxy for the Puzzlemaker. It does not establish the settings of a live service. The witnesses pass both checks even where absolute energies change.
+\subsection{Unequal exposure}
+The planned 50 runs per method supplemented earlier screens. The campaign stopped early. Puzzles 2, 6 and 8 have only screening results. Puzzles 1 and 3 have only 14 SA trials, and puzzles 5 and 7 have 44. A result of 0/3 gives little information about rare successes. Selection for difficulty and unequal trial counts limit comparisons across targets. The results supply no ranking of general solver performance.
+\begingroup\small
+\setlength\parskip{0pt}
+\bibliographystyle{abbrv}
+\bibliography{refs}
+\endgroup
+\newpage
+\appendix
+\section{Public targets}
+Read each block from left to right and concatenate the lines without spaces. A dot marks an unpaired nucleotide. Matching parentheses identify a base pair. The identifiers follow the benchmark tables. Witness sequences appear only in the separate reproduction files.
+\begingroup\setlength\parindent{0pt}\small\setlength\parskip{2pt}
+\target{1}{Knife Edge I}{157}{\footnotesize\ttfamily
+..(.........(((((.....))))).........).....(........((((.....))))........).....(........(((\\
+((....)))))........).....(.........(((((......))))).........)......\par}
+\target{2}{Knife Edge II}{162}{\footnotesize\ttfamily
+..(.........(((((.....))))).........).....(.........(((((......))))).........)......(.....\\
+....((((....)))).........)......(........((((.....))))........).........\par}
+\target{3}{Vienna 1 Only: Zigzag}{161}{\footnotesize\ttfamily
+...(.........(((((......))))).........)........(.......(((((.....))))).......).......(((((\\
+((.(((((.....))).)))))))))......(.........(((((.....))))).........)....\par}
+\target{4}{Vienna 1 Only: Four Rings}{160}{\footnotesize\ttfamily
+...(..........((((....))))..........).......(.......(((((......))))).......)........(.....\\
+..(((((....))))).......).......(.........(((((....))))).........).....\par}
+\target{5}{Register Shift I}{118}{\footnotesize\ttfamily
+..(..........((((....))))..........)......(.........((((....)))).........).....(.......(((\\
+(....)))).......)...........\par}
+\target{6}{Register Shift II}{115}{\footnotesize\ttfamily
+..(..........(((((....)))))..........)....(.........(((((....))))).........)....(.......((\\
+(((....))))).......).....\par}
+\target{7}{Short-Stem Junctions I}{180}{\footnotesize\ttfamily
+..(((.....(((....))).((....))...((....)).))).......(.........(((((.....))))).........)....\\
+..((.....((....)).((....))(((....))).....)).......(........((((....))))........)..........\par}
+\target{8}{Short-Stem Junctions II}{178}{\footnotesize\ttfamily
+..((((((...)))...((....))(((....))).))).......(........((((....))))........)......(.......\\
+..(((((.....))))).........)......((.((....))..((....)).(((...)))..((....)).....)).......\par}
+\target{9}{Crowded House I}{134}{\footnotesize\ttfamily
+...(.......((((....)))).......)......((...((....))..(......((((....)))).....).....((....))\\
+.))......(........((((....))))........).....\par}
+\target{10}{Crowded House II}{170}{\footnotesize\ttfamily
+...(.......((((.....)))).......)........(.......((((......)))).......)......((...((....)).\\
+.(......((((....)))).....).....((....)).))......(.......((((....)))).......)....\par}
+\endgroup
+\end{document}

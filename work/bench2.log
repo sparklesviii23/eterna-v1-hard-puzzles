@@ -1,0 +1,30 @@
+m 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+m 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+m 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+m 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+m 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+sa 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'iters': 20000}
+sa 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'iters': 20000}
+ref 0 refuted
+sa 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'iters': 20000}
+m 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+sa 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'iters': 20000}
+m 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+m 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+m 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+m 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+p 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'uniq_both': 0, 'requested': 10}
+sa 0 {'n': 10, 'mfe': 0, 'uniq': 0, 'iters': 20000}
+sa 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'iters': 20000}
+sa 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'iters': 20000}
+ref 1 refuted
+sa 1 {'n': 10, 'mfe': 0, 'uniq': 0, 'iters': 20000}

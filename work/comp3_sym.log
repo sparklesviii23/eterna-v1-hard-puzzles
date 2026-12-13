@@ -1,0 +1,9 @@
+modules 9
+c sym candidate 152 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/0'} 1585
+c sym unsolved 134 None 1595
+c sym unsolved 158 None 2175
+c sym candidate 157 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/0'} 1803
+c sym unsolved 131 None 1603
+c sym unsolved 165 None 2508
+c sym candidate 157 {'inv': {'n': 3, 'mfe': 0, 'uniq': 0, 'uniq_both': 0}, 'sa': '0/0'} 1680
+c sym unsolved 164 None 2317
